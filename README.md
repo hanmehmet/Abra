@@ -1,1 +1,1 @@
-# Abra için yapılan projeler ve görevler.
+# Abra için yapılan projeler.
