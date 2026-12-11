@@ -1,0 +1,11 @@
+Metin Analizi
+Toplam Kelime Sayisi: 7
+En Sik Kullanilan Kelime: burnun
+Cumle Sayisi: 1
+Ortalama Kelime Uzunlugu: 6.14
+Aranan Kelime: burnun
+Eslesme Sayisi: 2
+Degistirilen Kelime Sayisi: 0
+Metin Analizi Suresi: 0.001580 saniye
+Kelime Arama Suresi: 0.000100 saniye
+Kelime Degistirme Suresi: 0.000000 saniye
