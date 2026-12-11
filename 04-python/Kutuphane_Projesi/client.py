@@ -167,7 +167,12 @@ class KutuphaneIstemci(QWidget):
             QMessageBox.warning(self, "Hata", yanit.get("mesaj", ""))
 
     def closeEvent(self, event):
-        self.socket.close()
+        try:
+            self.socket.setsockopt(zmq.RCVTIMEO, 500)
+            self.istek_gonder({"islem": "kapat"})
+        except Exception:
+            pass
+        self.socket.close(linger=0)
         self.context.term()
         event.accept()
 

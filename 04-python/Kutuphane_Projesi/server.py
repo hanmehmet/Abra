@@ -90,8 +90,17 @@ def main():
     while True:
         mesaj = socket.recv_string()
         istek = json.loads(mesaj)
+
+        if istek.get("islem") == "kapat":
+            socket.send_string(json.dumps({"basarili": True}))
+            break
+
         yanit = istegi_isle(istek)
         socket.send_string(json.dumps(yanit, ensure_ascii=False))
+
+    socket.close()
+    context.term()
+    print("Sunucu kapatildi.")
 
 if __name__ == "__main__":
     main()
