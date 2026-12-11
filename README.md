@@ -1,1 +1,1 @@
-# Abra için yapılan projeler.
+# Abra için yapılan yazılım projeleri.
