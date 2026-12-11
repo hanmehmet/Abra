@@ -1,0 +1,23 @@
+{
+  "kitaplar": [
+    {
+      "isbn": "9789750718533",
+      "ad": "Kurk Mantolu Madonna",
+      "yazar": "Sabahattin Ali",
+      "adet": 3
+    },
+    {
+      "isbn": "9789750726439",
+      "ad": "Tutunamayanlar",
+      "yazar": "Oguz Atay",
+      "adet": 2
+    },
+    {
+      "isbn": "123123",
+      "ad": "wqeq",
+      "yazar": "qewqw",
+      "adet": 23
+    }
+  ],
+  "oduncler": []
+}
